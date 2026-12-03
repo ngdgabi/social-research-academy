@@ -21,6 +21,13 @@ Gyakorlatorientált, interaktív, **háromnyelvű (HU / EN / 中文)** társadal
 - **Önellenőrző Kvízek és Esettanulmányok:** 24 interaktív kérdés azonnali magyarázattal és 80%-os továbblépési küszöbbel + 4 módszertani esettanulmány.
 - **Oktatói Kézikönyv & 14 Hetes Tematika:** Flipped classroom és önálló tanulási ütemterv, 4 perc-pontos 90 perces műhely-óraterv és interaktív 100 pontos értékelési rubrika.
 - **12 Pontos Kutatás Előtti Gyorsteszt:** Interaktív ellenőrzőlista (`localStorage` mentéssel).
+- **v2.0 Vizuális, Videós, Példatári & Mobil Frissítés (HU / EN / 中文):**
+  - **6 Animált 1 Perces Magyarázó Videó (Micro-Videos):** Jelenetenkénti animált ábrákkal, szinkronizált feliratokkal és választható böngészős hangalámondással (`hu-HU` / `en-US` / `zh-CN`).
+  - **8 Vizuális Fogalmi Ábra (Inline SVG):** Wallace tudományköre, elemzési egységek & ökológiai tévedés, idődimenziók, céltábla (megbízhatóság vs. érvényesség), 4 mérési szint lépcsője, 95%-os konfidenciaintervallum, klasszikus kísérlet (`R → O1 → X → O2`) és látszólagos korreláció (`Z → X, Z → Y`).
+  - **30 Mindennapi Gyakorlati Példa:** Mind a 15 fejezetben 2–2 életszerű, mai példa és módszertani tanulság 3 nyelven.
+  - **Pontos Alfejezet-ugrás Kvízekből & Esettanulmányokból:** A válaszmagyarázat közvetlenül a releváns `§X.Y` alfejezetre ugrik kiemeléssel + „Vissza a kvízhez” gombbal.
+  - **28 Alapfogalmas Háromnyelvű Szótár (HU · EN · 中文) & Szakmai Kínai Terminológia-finomítás** (华夏出版社 *社会研究方法* standard kifejezésekkel).
+  - **Okostelefon-optimalizált Felület:** Mobil keresősáv, háttér-érintéssel záródó menü, görgethető táblázatok, 40+ px érintési felületek és lebegő „↑ Elejére” gomb.
 
 ## Forrásdokumentumok (Markdown)
 

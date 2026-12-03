@@ -159,7 +159,9 @@
       const hMatch = line.match(/^(#{1,4})\s+(.+)$/);
       if (hMatch) {
         const lvl = hMatch[1].length;
-        html += `<h${lvl}>${renderInline(hMatch[2])}</h${lvl}>`;
+        const secM = hMatch[2].match(/^(\d+)\.(\d+)/);
+        const idAttr = secM ? ` id="sec-${secM[1]}-${secM[2]}"` : "";
+        html += `<h${lvl}${idAttr}>${renderInline(hMatch[2])}</h${lvl}>`;
         i++;
         continue;
       }
@@ -335,8 +337,10 @@
     else if (view.type === "quiz") renderQuiz(main, view.id || 0);
     else if (view.type === "instructor") renderInstructor(main);
     else if (view.type === "checklist") renderChecklist(main);
+    else if (view.type === "media" && window.SRA_ENHANCEMENTS) window.SRA_ENHANCEMENTS.renderMediaView(main);
 
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: "instant" });
+    if (window.SRA_ENHANCEMENTS) window.SRA_ENHANCEMENTS.onViewRendered(view, main);
   }
 
   // ==================== VIEW 1: HOME ====================
@@ -1173,6 +1177,7 @@
       }
     };
 
+    window.SRA_BRIDGE = { navigate };
     initSearch();
     updateProgressUI();
     navigate({ type: "home" });
