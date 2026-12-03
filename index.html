@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="hu" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Társadalomkutatás Akadémia — Earl Babbie: The Basics of Social Research</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="sidebarToggle" class="icon-btn mobile-only" aria-label="Menü megnyitása">☰</button>
+        <div class="brand" id="brandHome" role="button" tabindex="0">
+          <div class="brand-logo">SR</div>
+          <div class="brand-text">
+            <span class="brand-title">Társadalomkutatás Akadémia</span>
+            <span class="brand-sub">Earl Babbie — The Basics of Social Research (4. kiadás)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input type="search" id="globalSearch" placeholder="Keresés fejezetek, fogalmak (Likert, ökológiai tévedés, IRB, kereszttábla...), kvízek között..." autocomplete="off" />
+          <div id="searchResults" class="search-dropdown hidden"></div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <button id="themeToggle" class="icon-btn" title="Világos / Sötét mód">☀</button>
+        <div class="progress-pill" id="progressPill" title="Tanulási előrehaladás">
+          <span class="progress-dot"></span>
+          <span id="progressText">0%</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside id="sidebar" class="sidebar">
+        <div class="sidebar-section">
+          <div class="sidebar-heading">Tanulási Központ</div>
+          <button class="nav-item active" data-view="home">
+            <span class="nav-icon">◈</span>
+            <span class="nav-label">Kezdőlap &amp; Oktatási Útvonal</span>
+          </button>
+          <button class="nav-item" data-view="labs">
+            <span class="nav-icon">⚙</span>
+            <span class="nav-label">Interaktív Laborok (4)</span>
+          </button>
+          <button class="nav-item" data-view="capstone">
+            <span class="nav-icon">✎</span>
+            <span class="nav-label">Capstone Munkafüzet</span>
+          </button>
+          <button class="nav-item" data-view="quiz">
+            <span class="nav-icon">✓</span>
+            <span class="nav-label">Önellenőrző Kvízek (24+4)</span>
+          </button>
+          <button class="nav-item" data-view="instructor">
+            <span class="nav-icon">▦</span>
+            <span class="nav-label">14 Hetes Tematika &amp; Oktatói</span>
+          </button>
+          <button class="nav-item" data-view="checklist">
+            <span class="nav-icon">☑</span>
+            <span class="nav-label">12 Pontos Gyorsteszt</span>
+          </button>
+        </div>
+
+        <div class="sidebar-section">
+          <div class="sidebar-heading">4 Rész &amp; 15 Fejezet</div>
+          <nav id="chapterNav" class="chapter-nav"></nav>
+        </div>
+
+        <div class="sidebar-footer">
+          <button id="resetProgressBtn" class="ghost-btn small">Haladás nullázása</button>
+        </div>
+      </aside>
+
+      <main id="mainContent" class="main-content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <script src="data/docs_bundle.js"></script>
+  <script src="data/course_meta.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
