@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>社会研究学院 — Earl Babbie: 社会研究基础</title>
+  <link rel="stylesheet" href="styles.css" />
+<style id="ngd-lang-css">
+.ngd-lang-sw{display:inline-flex;gap:3px;padding:3px;border-radius:10px;background:rgba(148,163,184,0.14);border:1px solid rgba(148,163,184,0.28);margin-right:8px}
+.ngd-lang-sw a{font-size:12px;font-weight:700;padding:4px 9px;border-radius:7px;text-decoration:none;color:inherit;opacity:.75;line-height:1.2}
+.ngd-lang-sw a:hover{opacity:1;background:rgba(148,163,184,0.2)}
+.ngd-lang-sw a.active{opacity:1;background:#10b981;color:#052e16}
+</style>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="sidebarToggle" class="icon-btn mobile-only" aria-label="打开菜单">☰</button>
+        <div class="brand" id="brandHome" role="button" tabindex="0">
+          <div class="brand-logo">SR</div>
+          <div class="brand-text">
+            <span class="brand-title">社会研究学院</span>
+            <span class="brand-sub">Earl Babbie — 社会研究基础（第4版）</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input type="search" id="globalSearch" placeholder="搜索章节、概念（李克特、生态谬误、IRB、交叉表...）、测验..." autocomplete="off" />
+          <div id="searchResults" class="search-dropdown hidden"></div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <nav class="ngd-lang-sw" aria-label="Language"><a href="index.html">HU</a><a href="index.en.html">EN</a><a href="index.zh.html" class="active" aria-current="page">中文</a></nav>
+        <button id="themeToggle" class="icon-btn" title="明亮 / 暗黑模式">☀</button>
+        <div class="progress-pill" id="progressPill" title="学习进度">
+          <span class="progress-dot"></span>
+          <span id="progressText">0%</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside id="sidebar" class="sidebar">
+        <div class="sidebar-section">
+          <div class="sidebar-heading">学习中心</div>
+          <button class="nav-item active" data-view="home">
+            <span class="nav-icon">◈</span>
+            <span class="nav-label">首页 &amp; 学习路径</span>
+          </button>
+          <button class="nav-item" data-view="labs">
+            <span class="nav-icon">⚙</span>
+            <span class="nav-label">互动实验室（4）</span>
+          </button>
+          <button class="nav-item" data-view="capstone">
+            <span class="nav-icon">✎</span>
+            <span class="nav-label">综合项目手册</span>
+          </button>
+          <button class="nav-item" data-view="quiz">
+            <span class="nav-icon">✓</span>
+            <span class="nav-label">自测测验（24+4）</span>
+          </button>
+          <button class="nav-item" data-view="instructor">
+            <span class="nav-icon">▦</span>
+            <span class="nav-label">14周课程 &amp; 教师</span>
+          </button>
+          <button class="nav-item" data-view="checklist">
+            <span class="nav-icon">☑</span>
+            <span class="nav-label">12项快速测试</span>
+          </button>
+        </div>
+
+        <div class="sidebar-section">
+          <div class="sidebar-heading">4部分 &amp; 15章</div>
+          <nav id="chapterNav" class="chapter-nav"></nav>
+        </div>
+
+        <div class="sidebar-footer">
+          <button id="resetProgressBtn" class="ghost-btn small">重置进度</button>
+        </div>
+      </aside>
+
+      <main id="mainContent" class="main-content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <script src="data/docs_bundle.zh.js"></script>
+  <script src="data/course_meta.zh.js"></script>
+  <script src="app.zh.js"></script>
+</body>
+</html>
