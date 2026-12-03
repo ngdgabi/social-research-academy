@@ -1,6 +1,13 @@
 # Társadalomkutatás Akadémia (Social Research Academy)
 
-Gyakorlatorientált, interaktív társadalomkutatási oktatási alkalmazás és teljes tananyagcsomag **Earl Babbie – *The Basics of Social Research* (4. kiadás)** alapján, magyar nyelven.
+Gyakorlatorientált, interaktív, **háromnyelvű (HU / EN / 中文)** társadalomkutatási oktatási alkalmazás és teljes tananyagcsomag **Earl Babbie – *The Basics of Social Research* (4. kiadás)** alapján.
+
+## Élő online elérés (GitHub Pages)
+
+- **Magyar (HU):** https://ngdgabi.github.io/social-research-academy/
+- **English (EN):** https://ngdgabi.github.io/social-research-academy/index.en.html
+- **简体中文 (ZH):** https://ngdgabi.github.io/social-research-academy/index.zh.html
+- **NGD Study Academy (összes kurzus):** https://ngdgabi.github.io/ngd-study-academy/
 
 ## Tartalom és modulok
 
